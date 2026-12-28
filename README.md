@@ -1,27 +1,33 @@
-![Garv Tandon · Applied ML and software engineering · Jaipur](./route.svg)
+![Garv Tandon — Aspiring software developer interested in machine learning and web development](./developer.svg)
 
-I’m a computer science student specialising in **AI and machine learning at Manipal University Jaipur**, graduating in 2028. I work with Python for ML and TypeScript for web apps. I’m also the kind of person who sees a full train and starts looking for a station where I could change trains.
+[LinkedIn](https://www.linkedin.com/in/garv-tandon-6b8667295/) · [LeetCode](https://leetcode.com/u/GARV23XYZ/) · [Projects](https://github.com/garv-sys?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/garv-tandon-6b8667295/) · [LeetCode](https://leetcode.com/u/GARV23XYZ/) · [Featured project](https://github.com/garv-sys/railroute-project)
+I’m Garv, a **B.Tech Computer Science student specialising in AI and ML** at Manipal University Jaipur, graduating in 2028. I build web applications in TypeScript and train machine learning models in Python. I’m especially interested in how software handles messy inputs, from missing data in a training set to an API that stops responding.
 
-## RailRoute · What if the direct train is full?
+## Technical skills
 
-I built [RailRoute](https://github.com/garv-sys/railroute-project) to find connections that a direct train search misses. The trickiest part was keeping two questions separate. **Can these trains connect?** And **can I actually get a seat on both?**
-
-| Inside the project | How it works |
+| Area | Tools and experience |
 | --- | --- |
-| [Find a change of trains](https://github.com/garv-sys/railroute-project/blob/main/src/app/api/search-split-candidates/route.ts) | Look for intermediate stations that connect both ends of the journey. |
-| [Check the options](https://github.com/garv-sys/railroute-project/blob/main/src/app/api/search-split-enrich/route.ts) | Process up to 30 candidate journeys per request for fare and availability checks. |
-| [Show where the data came from](https://github.com/garv-sys/railroute-project/blob/main/src/lib/confidence.ts) | Distinguish live results from cached, fallback, mock and unavailable data. |
+| Programming | Python, C++, TypeScript, JavaScript, C |
+| Machine learning | scikit-learn, classification, regression, feature engineering, model evaluation |
+| Data analysis | pandas, NumPy, Matplotlib, Jupyter |
+| Web development | Next.js, REST APIs, HTML, CSS |
+| Development tools | Git, GitHub, Vercel |
 
-*Live railway lookups are offline. The links above go straight to the TypeScript implementation.*
+## Selected work
 
-## What I’m exploring in ML
+**Supervised learning · Python, pandas, scikit-learn**  
+Built a workflow to explore raw data, prepare features, train classification and regression models, and evaluate their predictions.
 
-I’ve used **pandas, NumPy and scikit-learn** to prepare data, build features and evaluate classification and regression models. I’m especially interested in error analysis. If two models get the same accuracy, do they make the same mistakes?
+**[RailRoute](https://github.com/garv-sys/railroute-project) · TypeScript, Next.js**  
+Built a journey planner that finds connecting trains and batches fare and availability requests. Live lookups are currently offline.
+
+## What I’m learning
+
+I’m practising data structures and algorithms in C++ and exploring model error analysis. One question I’m interested in is whether two classifiers with similar accuracy make mistakes on the same examples.
 
 ## Summer 2027
 
-I’m looking for a **paid eight-week AI/ML internship** between 5 May and 15 July. I’m open to on-site or hybrid work in India and remote work from India. I’d love to help a team evaluate models, investigate data quality issues or build a product around a model.
+I’m looking for a **paid eight-week AI/ML engineering internship** between 5 May and 15 July 2027. I’m available on site or hybrid in India, or remotely from India.
 
-[Get in touch on LinkedIn ↗](https://www.linkedin.com/in/garv-tandon-6b8667295/)
+[Connect with me on LinkedIn ↗](https://www.linkedin.com/in/garv-tandon-6b8667295/)
