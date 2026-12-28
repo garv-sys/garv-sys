@@ -29,7 +29,3 @@ I like to start with a simple solution, find a case where it breaks, and figure 
 **Supervised learning** — Built a Python workflow to clean data, prepare features and evaluate classification and regression models.
 
 **[RailRoute](https://github.com/garv-sys/railroute-project)** — Built a journey planner that finds connecting trains and checks availability in batches. Live lookups are currently offline.
-
----
-
-**Summer 2027** · I’m looking for a paid eight-week AI/ML internship between 5 May and 15 July. I’m open to on-site and hybrid roles in India or remote work from India. [Get in touch](https://www.linkedin.com/in/garv-tandon-6b8667295/).
