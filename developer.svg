@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Garv Tandon | Aspiring software developer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0d101d"/><stop offset="1" stop-color="#201945"/></linearGradient>
+<linearGradient id="ink" x2=".9" y2="1"><stop stop-color="#c4b5ff"/><stop offset="1" stop-color="#8275ff"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#a39aff" opacity=".26"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+<rect x="720" y="10" width="470" height="260" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="54" y="62" fill="#b2a5ff" font-size="19" font-family="DejaVu Sans Mono, monospace" letter-spacing="3">ASPIRING SOFTWARE DEVELOPER</text>
+<text x="48" y="161" fill="#f8f8ff" font-weight="bold" font-size="86" letter-spacing="-4">Garv Tandon</text>
+<text x="54" y="222" fill="#d0d3e9" font-size="27">Machine learning<tspan fill="#8bf2da">&#160;&#160;/&#160;&#160;</tspan>Web development</text>
+</g>
+<g transform="translate(951 140) rotate(-8)">
+<rect x="-123" y="-83" width="246" height="166" rx="24" fill="#29224c" stroke="#6354aa" stroke-width="2" transform="translate(28 25)"/>
+<rect x="-123" y="-83" width="246" height="166" rx="24" fill="#3f3576" stroke="#9c8bff" stroke-width="2" transform="translate(14 13)"/>
+<rect x="-123" y="-83" width="246" height="166" rx="24" fill="#141329" stroke="url(#ink)" stroke-width="3"/>
+<g stroke="url(#ink)" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-43 -31 L-80 0 L-43 31"/><path d="M43 -31 L80 0 L43 31"/><path d="M14 -45 L-14 45" stroke="#8bf2da"/></g>
+</g></svg>
