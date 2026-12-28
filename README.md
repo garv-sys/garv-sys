@@ -1,33 +1,68 @@
-![Garv Tandon — Aspiring software developer interested in machine learning and web development](./developer.svg)
+<p align="center">
+  <img src="./intro.svg" width="520" alt="Hi, I'm Garv Tandon" />
+</p>
+<p align="center"><strong>Aspiring software developer &nbsp;·&nbsp; Machine learning &amp; web development</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/garv-tandon-6b8667295/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="https://leetcode.com/u/GARV23XYZ/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-22272E?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" /></a>
+  <a href="https://github.com/garv-sys?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/garv-tandon-6b8667295/) · [LeetCode](https://leetcode.com/u/GARV23XYZ/) · [Projects](https://github.com/garv-sys?tab=repositories)
+---
 
-I’m Garv, a **B.Tech Computer Science student specialising in AI and ML** at Manipal University Jaipur, graduating in 2028. I build web applications in TypeScript and train machine learning models in Python. I’m especially interested in how software handles messy inputs, from missing data in a training set to an API that stops responding.
+### 👋 About me
 
-## Technical skills
+- I’m a third-year **Computer Science (AI & ML)** student at **Manipal University Jaipur**, graduating in 2028.
+- I use **Python** to experiment with models and **TypeScript** to build web apps.
+- I’m practising **data structures and algorithms in C++**. My favourite part is figuring out which loop I can get rid of.
+- A question I’m exploring in ML — if two classifiers have the same accuracy, do they make the same mistakes?
 
-| Area | Tools and experience |
-| --- | --- |
-| Programming | Python, C++, TypeScript, JavaScript, C |
-| Machine learning | scikit-learn, classification, regression, feature engineering, model evaluation |
-| Data analysis | pandas, NumPy, Matplotlib, Jupyter |
-| Web development | Next.js, REST APIs, HTML, CSS |
-| Development tools | Git, GitHub, Vercel |
+### ⚙️ Tech stack
 
-## Selected work
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,sklearn,nextjs,html,css,git,github,vercel&amp;perline=12" alt="Python, C++, C, TypeScript, JavaScript, scikit-learn, Next.js, HTML, CSS, Git, GitHub and Vercel" width="580" />
+</p>
 
-**Supervised learning · Python, pandas, scikit-learn**  
-Built a workflow to explore raw data, prepare features, train classification and regression models, and evaluate their predictions.
+<details>
+<summary><strong>Programming languages</strong></summary>
 
-**[RailRoute](https://github.com/garv-sys/railroute-project) · TypeScript, Next.js**  
-Built a journey planner that finds connecting trains and batches fare and availability requests. Live lookups are currently offline.
+`Python` · `C++` · `C` · `TypeScript` · `JavaScript`
 
-## What I’m learning
+</details>
 
-I’m practising data structures and algorithms in C++ and exploring model error analysis. One question I’m interested in is whether two classifiers with similar accuracy make mistakes on the same examples.
+<details>
+<summary><strong>Data science &amp; machine learning</strong></summary>
 
-## Summer 2027
+`NumPy` · `pandas` · `Matplotlib` · `scikit-learn` · `Jupyter`
 
-I’m looking for a **paid eight-week AI/ML engineering internship** between 5 May and 15 July 2027. I’m available on site or hybrid in India, or remotely from India.
+Data exploration, feature engineering, classification, regression and model evaluation.
 
-[Connect with me on LinkedIn ↗](https://www.linkedin.com/in/garv-tandon-6b8667295/)
+</details>
+
+<details>
+<summary><strong>Web development</strong></summary>
+
+`Next.js` · `HTML` · `CSS` · `REST APIs`
+
+</details>
+
+<details>
+<summary><strong>Tools &amp; platforms</strong></summary>
+
+`Git` · `GitHub` · `Vercel`
+
+</details>
+
+### 🧪 Projects
+
+**Supervised learning** · Built a Python workflow to clean data, prepare features and evaluate classification and regression models.
+
+**[RailRoute](https://github.com/garv-sys/railroute-project)** · Built a Next.js planner that finds connecting trains when a direct route isn’t available. Live lookups are offline.
+
+---
+
+### 🟢 Summer 2027
+
+I’m looking for a **paid eight-week AI/ML internship** between **5 May and 15 July 2027**. I’m open to on-site or hybrid work in India and remote work from India.
+
+[Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/garv-tandon-6b8667295/)
